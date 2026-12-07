@@ -37,7 +37,7 @@ a{color:inherit}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 </style>
 <main class="app">
-  <img class="emb" src="img/emblem.png" alt="Why So Much Hate">
+  <img class="emb" src="emblem.png" alt="Why So Much Hate">
 
 <style>
 .stage{position:relative;perspective:1100px;perspective-origin:50% 45%;display:grid;place-items:center;touch-action:pan-y;cursor:grab;user-select:none;overflow:hidden}
@@ -69,7 +69,7 @@ a{color:inherit}
     <a class="btn b1" href="https://judahwestonisokeys.ffm.to/wsmhdeluxe" rel="noopener noreferrer">Stream Why So Much Hate</a>
     <a class="btn b2" href="https://goodtalk.xyz/collections/judah-weston-isokeys" rel="noopener noreferrer">Shop The Merch</a>
     <div class="by">Judah Weston &amp; IsoKeys</div>
-    <a class="gt" href="https://goodtalk.xyz" rel="noopener noreferrer" aria-label="GoodTalk"><img src="img/goodtalk.png" alt="GoodTalk" width="310" height="360"></a>
+    <a class="gt" href="https://goodtalk.xyz" rel="noopener noreferrer" aria-label="GoodTalk"><img src="goodtalk.png" alt="GoodTalk" width="310" height="360"></a>
   </div>
 </main>
 
@@ -78,7 +78,7 @@ a{color:inherit}
 const IMGS=['lp','03','10','05','08','07','06','01','02','04','09'];
 const N=IMGS.length,STEP=360/N;
 const ring=document.getElementById('ring'),stage=document.getElementById('stage');
-ring.innerHTML=IMGS.map((k,i)=>`<div class="card${k==='lp'?' lp':''}"><img src="img/${k}.jpg" alt="${k==='lp'?'Why So Much Hate album cover':'Gallery photograph'}" draggable="false" decoding="async"><i></i></div>`).join('');
+ring.innerHTML=IMGS.map((k,i)=>`<div class="card${k==='lp'?' lp':''}"><img src="${k}.jpg" alt="${k==='lp'?'Why So Much Hate album cover':'Gallery photograph'}" draggable="false" decoding="async"><i></i></div>`).join('');
 const cards=[...ring.children];
 const shades=cards.map(c=>c.querySelector("i"));
 let R=0;
